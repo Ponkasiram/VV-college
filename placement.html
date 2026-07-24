@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/ico" href="vv.jpg">
+    <title>VV College of Engineering</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        h3{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <nav class="d-flex flex-row mb-3 bg-secondary">
+        <div id="demo" class="nav-item p-3 float-start" data-page="index.html" style="cursor: pointer;">HOME |</div>
+        <div id="demo3" class="nav-item p-3 float-start" data-page="placement.html" style="cursor: pointer;">PLACEMENT |</div>
+        <div id="demo4" class="nav-item p-3 float-start" data-page="alumini.html" style="cursor: pointer;">ALUMINI |</div>
+        <div id="demo5" class="nav-item p-3 float-start" data-page="galary.html" style="cursor: pointer;">GALLERY |</div>
+        <div id="demo6" class="nav-item p-3 float-start" data-page="feedback.html" style="cursor: pointer;">FEEDBACK |</div>
+    </nav>
+    <h3 class="text-dark text-center">About Training and Placement</h3>
+    <p class="container">Training and Placement Cell is an integral part of our institution. The institute has provided the complete infrastructure for effective functioning of the cell. The cell is sensitized to function all through the year towards generating placement and training opportunities for the students. Training activities are organized throughout the year in an effort towards preparing the prospective students for the campus selection programmes.</p><br>
+    <p class="container">Reputed industrial houses across the country visit our institute regularly for the campus recruitment programmes. Our pioneering efforts have borne fruits in achieving academic-industrial rapport and we are proud that our students are absorbed by leading giants in the industrial firmament. The placement cell coordinates quite well with the corporate sector and provides well-developed infrastructure to facilitate the campus selection programmes.</p><br>
+    <p class="container">The cell is designed to function with a high degree of professionalism. It provides almost instantaneous data to the corporate sector with regard to the candidates available for consideration towards placement in accordance with the preserved requirements. Indeed, we have been appreciated more often by the industrial houses for this special feature embedded in our work philosophy.</p><br>
+    <p class="container">To coordinate the placement activities the college has a separate Placement cell. The placement cell manages its activities collectively by the students and all head of departments. The Staff coordinators support in all the Training and Placement Cell activities. The Placement cell has adopted an effective communication system to keep the students informed about potential job opportunities and guide from time to time.</p><br>
+    <h3 class="text-dark container">CONTACT DETAILS:</h3>
+    <p class="container">Mr. M. Vignesh</p>
+    <p class="container">Placement Officer</p><br>
+    <p class="container">Placement Cell, V V College of Engineering,<br>V V Nagar, Arasoor Sathankulam Taluk, Tuticorin District - 628 656,<br>Tamil Nadu, India.<br><br>Website: www.vvcoe.org,<br>Email ID: placements@vvcoe.org,<br>Telephone: 04637 - 274 300,<br>Mobile: +91 95006 50977.</p>
+    <footer class="footer-section footer-section-two common-footer-section bg-secondary">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-3 col-md-6 col-sm-6 col-12">
+                    <div class="widgets-item widgets-p-top">
+                        <div class="news-letter">
+                            <h4>Address</h4>
+                            <div class="widgets-contacts">
+                                <ul type="none">
+                                    <li>V V College of Engineering,</li>
+                                    <li>V V Nagar, Arasoor,</li>
+                                    <li>Tisaiyanvilai(Via), Sathankulam Taluk,</li>
+                                    <li>Tuticorin District - 628 656.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-2 col-md-6 col-sm-6 col-12 ">
+                <div class="widgets-item widgets-p-top d-sm-flex d-block justify-content-around ">
+                    <div class="widgets-link-items">
+                        <h4>Quick Links</h4>
+                        <ul type="none">
+                            <li data-page="https://www.vvcoe.org/sites/all/themes/custom/edu/images/faculty_profile/Faculty%20Profile.pdf">Faculty Profile</li>
+                            <li data-page="https://www.vvcoe.org/Internal-quality-assurance-cell">Internal Assurance cell</li>
+                            <li data-page="https://www.vvcoe.org/vvedc">EDC</li>
+                            <li data-page="https://www.vvcoe.org/women-empowerment-cell">Woman Empowerment Cell</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-4 col-md-6 col-sm-6 col-12 ">
+                <div class="widgets-item widgets-p-top d-sm-flex d-block justify-content-around ">
+                    <div>
+                        <h4>Working hours - Classes</h4>
+                        <ul type="none">
+                            <li>Monday through Friday</li>
+                            <li>9.30AM - 4.30PM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+         document.querySelectorAll('.nav-item').forEach(function (item) {
+            item.addEventListener('click', function () {
+                window.location.href = item.getAttribute('data-page');
+            });
+        });
+        document.querySelectorAll("ul li").forEach(function(item){
+            item.addEventListener('click', function(){
+                window.location.href = item.getAttribute('data-page');
+            });
+        });
+    </script>
+</body>
+</html>

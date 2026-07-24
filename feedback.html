@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/ico" href="vv.jpg">
+    <title>VV College of Engineering</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        .form-container{
+            align-items: center;
+            background-color: white;
+            padding: 30px 40px;
+            border-radius: 10px;
+            width: 350px;
+            box-shadow: 0010px rgba(0,0,0.2);
+        }
+        h2, h3{
+            text-align: center;
+        }
+        input, select, button, label{
+            display: block;
+            width: 100%;
+            margin: 8px;
+            padding: 10px;
+            font-size: 14px;
+            border: 10x solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+        button{
+            background-color: #907BFF;
+            color: white;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+        }
+        button.hover{
+            background-color: #0056b3;
+        }
+        .reset.btn{
+            background: gray;
+        }
+        .error{
+            color:red;
+            font-size: 13px;
+        }
+        .success{
+            color: green;
+            text-align: center;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        #result{
+            display: none;
+            margin-top: 20px;
+        }
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        table, th, td{
+            border: 1px solid #333;
+        }
+        th{
+            background: #0078FF;
+            color: white;
+            padding: 0px;
+        }
+        td{
+            padding: 0px;
+            text-align: center;
+        }
+    </style>
+    </style>
+</head>
+<body>
+    <nav class="d-flex flex-row mb-3 bg-secondary">
+        <div id="demo" class="nav-item p-3 float-start" data-page="index.html" style="cursor: pointer;">HOME |</div>
+        <div id="demo3" class="nav-item p-3 float-start" data-page="placement.html" style="cursor: pointer;">PLACEMENT |</div>
+        <div id="demo4" class="nav-item p-3 float-start" data-page="alumini.html" style="cursor: pointer;">ALUMINI |</div>
+        <div id="demo5" class="nav-item p-3 float-start" data-page="galary.html" style="cursor: pointer;">GALLERY |</div>
+        <div id="demo6" class="nav-item p-3 float-start" data-page="feedback.html" style="cursor: pointer;">FEEDBACK |</div>
+    </nav>
+    <div class="form-container align-center">
+        <h2>Feedback form</h2>
+        <form id="myform align-center">
+            <label>Name:</label>
+            <input type="text" id="username" onfocus="handlefocus(this)" onblur="handleblur(this)" oninput="clearError('username')">
+            <span id="userError" class="error"></span>
+             <label>Phone:</label>
+            <input type="number" id="number" onfocus="handlefocus(this)" onblur="handleblur(this)" oninput="clearError('username')">
+            <span id="numberError" class="error"></span>
+            <label>Email:</label>
+            <input type="text" id="email" onfocus="handlefocus(this)" onblur="handleblur(this)" oninput="clearError('emailError')">
+            <span id="emailError" class="error"></span>
+            <label>Select category:</label>
+            <select id="country" onchange="clearError('countryError')">
+                <option value="">----Select----</option>
+                <option>Admission</option>
+                <option>Hostal</option>
+                <option>Scholarship</option>
+            </select>
+            <span id="countryError" class="error"></span>
+            <button type="submit" onclick="handleclick()">Submit</button>
+            <button type="reset" class="reset-btn">reset</button>
+            <p id="message" class="success"></p>
+        </form>
+        <div id="result">
+            <h3>Submitted Details</h3>
+            <table>
+                <tr>
+                    <th>UserName</th>
+                    <th>Email</th>
+                    <th>Country</th>
+                </tr>
+                <tr>
+                    <td id="rUsername"></td>
+                    <td id="rEmail"></td>
+                    <td id="rCountry"></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+    <footer class="footer-section footer-section-two common-footer-section bg-secondary">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-3 col-md-6 col-sm-6 col-12">
+                    <div class="widgets-item widgets-p-top">
+                        <div class="news-letter">
+                            <h4>Address</h4>
+                            <div class="widgets-contacts">
+                                <ul type="none">
+                                    <li>V V College of Engineering,</li>
+                                    <li>V V Nagar, Arasoor,</li>
+                                    <li>Tisaiyanvilai(Via), Sathankulam Taluk,</li>
+                                    <li>Tuticorin District - 628 656.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-2 col-md-6 col-sm-6 col-12 ">
+                <div class="widgets-item widgets-p-top d-sm-flex d-block justify-content-around ">
+                    <div class="widgets-link-items">
+                        <h4>Quick Links</h4>
+                        <ul type="none">
+                            <li data-page="https://www.vvcoe.org/sites/all/themes/custom/edu/images/faculty_profile/Faculty%20Profile.pdf">Faculty Profile</li>
+                            <li data-page="https://www.vvcoe.org/Internal-quality-assurance-cell">Internal Assurance cell</li>
+                            <li data-page="https://www.vvcoe.org/vvedc">EDC</li>
+                            <li data-page="https://www.vvcoe.org/women-empowerment-cell">Woman Empowerment Cell</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-4 col-md-6 col-sm-6 col-12 ">
+                <div class="widgets-item widgets-p-top d-sm-flex d-block justify-content-around ">
+                    <div>
+                        <h4>Working hours - Classes</h4>
+                        <ul type="none">
+                            <li>Monday through Friday</li>
+                            <li>9.30AM - 4.30PM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" 
+        crossorigin="anonymous">
+        document.querySelectorAll('.nav-item').forEach(function (item) {
+        item.addEventListener('click', function () {
+            const page = item.getAttribute('data-page');
+            if (page) {
+                window.location.href = page;
+            }
+        });
+    });
+    document.querySelectorAll("ul li").forEach(function (item) {
+        item.addEventListener('click', function () {
+            const page = item.getAttribute('data-page');
+            if (page) {
+                window.location.href = page;
+        }});
+    });
+    function handlefocus(el){
+            el.style.backgroundcolor="#e6f7ff";
+        }
+        function handleblur(el){
+            el.style.backgroundcolor="";
+        }
+        function clearError(id){
+            document.getElementById(id).innerHTML="";
+            document.getElementById("message").innerHTML="";
+        }
+        function handleclick(){
+            document.writeln("Submitted Button Clicked");
+        }
+        document.getElementById("myform").onsubmit=function(event){
+            event.preventDefault();
+            let username=document.getElementById("username").value.trim();
+            let number=document.getElementById("number").value.trim();
+            let Email=document.getElementById("email").value.trim();
+            let Country=document.getElementById("country").value.trim();
+            let valid=true;
+            document.getElementById("userError").innerHTML;
+            document.getElementById("numbererror").innerHTML;
+            document.getElementById("emailError").innerHTML;
+            document.getElementById("countryError").innerHTML;
+            document.getElementById("maeesge").innerHTML;
+            if(username===""){
+                document.getElementById("userError").innerHTML="UserName is Required";
+                valid=false;
+            }
+            if(number===""){
+                document.getElementById("numberError").innerHTML="UserName is Required";
+                valid=false;
+            }
+            let emailpattern=/^[^]+@[^]+\.[a-z]{2,3}$/;
+            if(!email.match(emailpattern)){
+                document.getElementById("emailError").innerHTML="Enter valid Email";
+                valid=false;
+            }else{
+                document.getElementById("emailError").innerHTML="";
+            }
+            if(Country===""){
+                document.getElementById("counteryError").innerHTML="Select Country";
+                valid=false;
+            }
+            if(valid){
+                document.getElementById("massage").innerHTML="Form submitted Successfully";
+                document.getElementById("rUsername").innerHTML=UserName;
+                document.getElementById("rnumber").innerHTML=number;
+                document.getElementById("rEmail").innerHTML=Email;
+                document.getElementById("rCountry").innerHTML=Country;
+                document.getElementById("result").innerHTML="block";
+                document.writeln(username,Email,Country);
+            }
+        }
+        document.getElementById("myform").onreset=function(){
+            document.getElementById("userError").innerHTML="";
+            document.getElementById("numberError").innerHTML="";
+            document.getElementById("emailError").innerHTML="";
+            document.getElementById("countryError").innerHTML="";
+            document.getElementById("message").innerHTML="";
+            document.getElementById("result").style.display="none";
+            document.writeln("Form Reset");
+        }
+    </script>
+</body>
+</html>
